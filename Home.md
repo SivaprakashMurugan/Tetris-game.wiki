@@ -1,3 +1,3 @@
 Welcome to the Tetris-game wiki!
 
-         Tetris or tetromino is an interesting game of blocks.  Differently shaped blocks fall from the top of the screen
+         Tetris or tetromino using PYTHON is arrangement of bloccks fall from top of screen. The players name and score gets stored in database.
